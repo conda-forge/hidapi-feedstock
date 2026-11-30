@@ -19,7 +19,7 @@ requirements:
   build:
     - {{ compiler('c') }}
     - {{ stdlib('c') }}
-    - pkg-config
+    - pkgconf
   host:
     - cython
     - libudev  # [linux]
